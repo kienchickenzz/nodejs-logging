@@ -1,0 +1,10 @@
+filebeat.inputs:
+    - type: filestream
+      id: app-logs
+      enabled: true
+      paths:
+          - /logs/*.log
+
+output.logstash:
+    hosts: ["logstash:5044"]
+  
